@@ -1,0 +1,78 @@
+
+:root {
+    font-family: Inter, "Segoe UI", Arial, sans-serif;
+
+    --app-bg: #f4f7fb;
+    --surface: #ffffff;
+    --sidebar-bg: #101d35;
+
+    --text-primary: #172033;
+    --text-secondary: #475569;
+    --text-muted: #94a3b8;
+
+    --border-color: #e7ecf3;
+    --hover-bg: #f1f5f9;
+
+    --accent: #2563eb;
+    --accent-soft: #eff6ff;
+
+    --card-shadow: 0 4px 20px rgba(15, 23, 42, 0.045);
+}
+
+[data-theme="dark"] {
+    color-scheme: dark;
+
+    --app-bg: #0b1220;
+    --surface: #111c2e;
+    --sidebar-bg: #080f1e;
+
+    --text-primary: #f1f5f9;
+    --text-secondary: #cbd5e1;
+    --text-muted: #8998ae;
+
+    --border-color: #243249;
+    --hover-bg: #1c2a40;
+
+    --accent: #60a5fa;
+    --accent-soft: #172c49;
+
+    --card-shadow: 0 4px 20px rgba(0, 0, 0, 0.16);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+    margin: 0;
+    min-height: 100%;
+}
+
+body {
+    background: var(--app-bg);
+    color: var(--text-primary);
+    font-family: Inter, "Segoe UI", Arial, sans-serif;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+button,
+input,
+textarea,
+select {
+    font: inherit;
+}
+
+button {
+    -webkit-tap-highlight-color: transparent;
+}
+
+a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+::selection {
+    background: #bfdbfe;
+    color: #1e3a8a;
+}

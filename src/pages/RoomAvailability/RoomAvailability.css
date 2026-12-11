@@ -1,0 +1,335 @@
+
+.availability-page {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    color: var(--text-primary);
+}
+
+.availability-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+}
+
+.availability-header h1 {
+    margin: 0 0 6px;
+    font-size: 26px;
+    font-weight: 750;
+}
+
+.availability-header p,
+.availability-list-header p {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 13px;
+}
+
+.availability-refresh,
+.availability-search-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 11px 17px;
+    border: none;
+    border-radius: 9px;
+    background: var(--primary);
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.availability-refresh:disabled,
+.availability-search-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.availability-filter-panel,
+.availability-list-panel,
+.availability-stat-card {
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+}
+
+.availability-filter-panel {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(150px, 1fr)) auto;
+    align-items: end;
+    gap: 14px;
+    padding: 20px;
+}
+
+.availability-field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+}
+
+.availability-field label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--text-secondary);
+    font-size: 12px;
+    font-weight: 650;
+}
+
+.availability-field input,
+.availability-field select,
+.availability-list-controls select,
+.availability-search-input input {
+    width: 100%;
+    min-width: 0;
+    height: 42px;
+    padding: 0 11px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    background: var(--input-bg, var(--card-bg));
+    color: var(--text-primary);
+    font: inherit;
+    font-size: 13px;
+    outline: none;
+}
+
+.availability-field input:focus,
+.availability-field select:focus,
+.availability-list-controls select:focus,
+.availability-search-input input:focus {
+    border-color: var(--primary);
+}
+
+.availability-search-btn {
+    background: blue;
+    height: 42px;
+    white-space: nowrap;
+}
+
+.availability-error {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 13px 15px;
+    border: 1px solid #efb4b4;
+    border-radius: 9px;
+    background: #fff1f1;
+    color: #b42318;
+    font-size: 13px;
+}
+
+.availability-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.availability-stat-card {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 20px;
+}
+
+.availability-stat-icon {
+    display: grid;
+    place-items: center;
+    width: 46px;
+    height: 46px;
+    border-radius: 12px;
+}
+
+.availability-stat-icon.total {
+    background: #e9efff;
+    color: #3158bd;
+}
+
+.availability-stat-icon.available {
+    background: #e4f8ed;
+    color: #16834b;
+}
+
+.availability-stat-icon.unavailable {
+    background: #fff0e5;
+    color: #c66a20;
+}
+
+.availability-stat-card span {
+    color: var(--text-secondary);
+    font-size: 12px;
+}
+
+.availability-stat-card h2 {
+    margin: 5px 0 0;
+    font-size: 25px;
+    font-weight: 750;
+}
+
+.availability-list-panel {
+    overflow: hidden;
+}
+
+.availability-list-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    padding: 20px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.availability-list-header h2 {
+    margin: 0 0 6px;
+    font-size: 17px;
+}
+
+.availability-list-controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.availability-list-controls select {
+    width: 145px;
+}
+
+.availability-search-input {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 210px;
+    padding-left: 11px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    color: var(--text-secondary);
+}
+
+.availability-search-input input {
+    border: none;
+    background: transparent;
+}
+
+.availability-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.availability-table {
+    width: 100%;
+    border-collapse: collapse;
+    white-space: nowrap;
+}
+
+.availability-table th,
+.availability-table td {
+    padding: 15px 18px;
+    text-align: left;
+    border-bottom: 1px solid var(--border-color);
+    font-size: 13px;
+}
+
+.availability-table th {
+    background: var(--table-header-bg, var(--card-bg));
+    color: var(--text-secondary);
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+}
+
+.availability-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.availability-table tbody tr:hover {
+    background: var(--hover-bg, rgba(100, 116, 139, 0.05));
+}
+
+.availability-badge,
+.operational-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 5px 9px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.availability-badge.available,
+.operational-badge.clean {
+    background: #e4f8ed;
+    color: #16834b;
+}
+
+.availability-badge.unavailable {
+    background: #fff0e5;
+    color: #b65b18;
+}
+
+.operational-badge.dirty {
+    background: #fff4d8;
+    color: #986700;
+}
+
+.operational-badge.maintenance,
+.operational-badge.inactive {
+    background: #ffe8e8;
+    color: #b42318;
+}
+
+.availability-empty {
+    padding: 45px 20px;
+    text-align: center;
+    color: var(--text-secondary);
+    font-size: 14px;
+}
+
+.spinning {
+    animation: availability-spin 1s linear infinite;
+}
+
+@keyframes availability-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@media (max-width: 1150px) {
+    .availability-filter-panel {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .availability-search-btn {
+        width: 100%;
+    }
+}
+
+@media (max-width: 700px) {
+    .availability-header,
+    .availability-list-header {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .availability-refresh {
+        width: 100%;
+    }
+
+    .availability-filter-panel,
+    .availability-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .availability-list-controls {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .availability-search-input,
+    .availability-list-controls select {
+        width: 100%;
+    }
+}
