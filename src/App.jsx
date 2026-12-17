@@ -21,7 +21,12 @@ import Rooms from "./pages/Rooms/Rooms";
 import RoomTypes from "./pages/RoomTypes/RoomTypes";
 import Tariffs from "./pages/Tariffs/Tariffs";
 import RoomAvailability from "./pages/RoomAvailability/RoomAvailability";
-
+import Bookings from "./pages/Bookings/Bookings";
+import CreateBooking from "./pages/Bookings/CreateBooking";
+import BookingDetails from "./pages/Bookings/BookingDetails";
+import Invoices from "./pages/Invoices/Invoices";
+import InvoiceDetails from "./pages/Invoices/InvoiceDetails";
+import Payments from "./pages/Payments/Payments";
 function App() {
     return (
         <BrowserRouter>
@@ -43,11 +48,9 @@ function App() {
                                     path="room-availability"
                                     element={<RoomAvailability />}
                                 />
-                                <Route
-                                    path="bookings"
-                                    element={<ModulePlaceholder title="Booking Management" />}
-                                />
-
+                              <Route path="bookings" element={<Bookings />} />
+                              <Route path="bookings/create" element={<CreateBooking />} />
+                              <Route path="bookings/:id" element={<BookingDetails />} />
                                 <Route
                                     path="guests"
                                     element={<ModulePlaceholder title="Guest Management" />}
@@ -55,13 +58,16 @@ function App() {
 
                                 <Route
                                     path="invoices"
-                                    element={<ModulePlaceholder title="Invoice Management" />}
+                                    element={<Invoices />} />
+                              <Route
+                                    path="/invoices/:id"
+                                    element={<InvoiceDetails />}
                                 />
 
                                 <Route
                                     path="payments"
-                                    element={<ModulePlaceholder title="Payment Management" />}
-                                />
+                                    element={<Payments />} />
+                                
 
                                 <Route element={
                                     <RoleRoute allowedRoles={["ADMIN", "MANAGER"]} />
